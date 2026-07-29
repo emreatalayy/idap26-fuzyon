@@ -1,0 +1,32 @@
+single-modality ablation...
+  temp   F1=0.025
+  light  F1=0.539
+  sound  F1=0.950
+  co2    F1=0.903
+  pir    F1=0.985
+  dominant: pir
+main comparison...
+  seed 0 done (1970s)
+  seed 1 done (2028s)
+  seed 2 done (2093s)
+  seed 3 done (2150s)
+  seed 4 done (2216s)
+  seed 5 done (2275s)
+  seed 6 done (2353s)
+  seed 7 done (2448s)
+  seed 8 done (2505s)
+  seed 9 done (2591s)
+  seed 10 done (2658s)
+  seed 11 done (2724s)
+
+DONE in 2724s
+  clean hybrid F1=0.755
+  clean ugf    F1=0.943
+  clean rf     F1=0.567
+  robustness (pir corrupted):
+    hybrid  dropout=0.536 noise=0.692 stuck=0.767 drift=0.441
+    ugf     dropout=0.768 noise=0.925 stuck=0.841 drift=0.932
+    rf      dropout=0.567 noise=0.567 stuck=0.567 drift=0.568
+  uncertainty clean : [0.317, 0.163, 0.14, 0.272, 0.163]
+  uncertainty dropout: [0.317, 0.163, 0.14, 0.272, 0.95]
+  faithfulness: {"permutation": {"spearman": 0.19999999999999998, "spearman_p": 0.747060078104662, "kendall": 0.19999999999999998, "kendall_p": 0.8166666666666667, "top1_hit": false}, "ugf_inverse_uncertainty": {"spearman": 0.49999999999999994, "spearman_p": 0.39100221895577053, "kendall": 0.39999999999999997, "kendall_p": 0.48333333333333334, "top1_hit": false}}

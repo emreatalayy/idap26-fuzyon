@@ -1,0 +1,30 @@
+== C1 Candanedo occupancy ==
+  arch cnn         test2 F1=0.752 AUC=0.965
+  arch transformer test2 F1=0.812 AUC=0.976
+  arch hybrid      test2 F1=0.853 AUC=0.975
+  mod  Temperature   test2 F1=0.599 AUC=0.805
+  mod  Humidity      test2 F1=0.174 AUC=0.439
+  mod  Light         test2 F1=0.979 AUC=0.999
+  mod  CO2           test2 F1=0.460 AUC=0.749
+  mod  HumidityRatio test2 F1=0.377 AUC=0.610
+== S1 Sharjah occupancy proxy ==
+  arch cnn         F1=0.399 AUC=0.481
+  arch transformer F1=0.225 AUC=0.489
+  arch hybrid      F1=0.294 AUC=0.481
+  mod  temp          F1=0.240 AUC=0.414
+  mod  hum           F1=0.536 AUC=0.523
+  mod  energy        F1=0.000 AUC=0.500
+  mod  temp+hum      F1=0.359 AUC=0.510
+== S2 Sharjah energy regression ==
+  arch cnn         RMSE=53.7 MAE=34.9
+  arch transformer RMSE=53.0 MAE=34.4
+  arch hybrid      RMSE=52.4 MAE=34.3
+  mod  temp          RMSE=61.4 MAE=42.6
+  mod  hum           RMSE=66.0 MAE=43.1
+  mod  time          RMSE=64.8 MAE=41.7
+  mod  temp+hum      RMSE=63.0 MAE=42.7
+== X1 Cross-dataset generalization {Temp,Hum} ==
+  cand->cand F1=0.436  cand->shar F1=0.187
+  shar->shar F1=0.359  shar->cand F1=0.480
+
+DONE in 5600s -> C:\Users\atala\Desktop\idap\kod\results\results.json

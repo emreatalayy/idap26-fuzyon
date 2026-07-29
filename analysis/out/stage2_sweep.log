@@ -1,0 +1,61 @@
+  [candanedo] ugf_nodrop seed 0
+  [candanedo] ugf_nodrop seed 1
+  [candanedo] ugf_nodrop seed 2
+  [candanedo] ugf_nodrop seed 3
+  [candanedo] ugf_nodrop seed 4
+  [candanedo] ugf_nodrop seed 5
+  [candanedo] ugf_nodrop seed 6
+  [candanedo] ugf_nodrop seed 7
+  [candanedo] ugf_nodrop seed 8
+  [candanedo] ugf_nodrop seed 9
+  [candanedo] ugf_nodrop seed 10
+  [candanedo] ugf_nodrop seed 11
+  [candanedo] lf_avg seed 0
+  [candanedo] lf_avg seed 1
+  [candanedo] lf_avg seed 2
+  [candanedo] lf_avg seed 3
+  [candanedo] lf_avg seed 4
+  [candanedo] lf_avg seed 5
+  [candanedo] lf_avg seed 6
+  [candanedo] lf_avg seed 7
+  [candanedo] lf_avg seed 8
+  [candanedo] lf_avg seed 9
+  [candanedo] lf_avg seed 10
+  [candanedo] lf_avg seed 11
+  [uci864] ugf_nodrop seed 0
+  [uci864] ugf_nodrop seed 1
+  [uci864] ugf_nodrop seed 2
+  [uci864] ugf_nodrop seed 3
+  [uci864] ugf_nodrop seed 4
+  [uci864] ugf_nodrop seed 5
+  [uci864] ugf_nodrop seed 6
+  [uci864] ugf_nodrop seed 7
+  [uci864] ugf_nodrop seed 8
+  [uci864] ugf_nodrop seed 9
+  [uci864] ugf_nodrop seed 10
+  [uci864] ugf_nodrop seed 11
+  [uci864] lf_avg seed 0
+  [uci864] lf_avg seed 1
+  [uci864] lf_avg seed 2
+  [uci864] lf_avg seed 3
+  [uci864] lf_avg seed 4
+  [uci864] lf_avg seed 5
+  [uci864] lf_avg seed 6
+  [uci864] lf_avg seed 7
+  [uci864] lf_avg seed 8
+  [uci864] lf_avg seed 9
+  [uci864] lf_avg seed 10
+  [uci864] lf_avg seed 11
+wrote 1728 rows -> C:\Users\atala\Desktop\idap\stage2_out/stage1_raw.json
+
+=== candanedo (840 cells) ===
+  Spearman(delta_u, damage)      rho=+0.149  p=0.0000
+  Spearman(detector, damage)     rho=+0.003   <- expect ~0
+  detection rate at delta_u>0.25 0.048
+  max |delta_u| on INTACT heads  0.00e+00   <- must be ~0
+
+=== uci864 (840 cells) ===
+  Spearman(delta_u, damage)      rho=+0.108  p=0.0017
+  Spearman(detector, damage)     rho=+0.268   <- expect ~0
+  detection rate at delta_u>0.25 0.233
+  max |delta_u| on INTACT heads  0.00e+00   <- must be ~0

@@ -1,0 +1,326 @@
+{
+  "config": {
+    "seeds": [
+      0
+    ],
+    "epochs": 6
+  },
+  "C1": {
+    "arch:cnn|mods:all": {
+      "datatest": {
+        "f1_mean": 0.9091886082751209,
+        "f1_std": 0.0,
+        "auc_mean": 0.9823425759670863,
+        "auc_std": 0.0,
+        "acc_mean": 0.936130007558579,
+        "acc_std": 0.0
+      },
+      "datatest2": {
+        "f1_mean": 0.8166383701188455,
+        "f1_std": 0.0,
+        "auc_mean": 0.9561213755244742,
+        "auc_std": 0.0,
+        "acc_mean": 0.9334223774786807,
+        "acc_std": 0.0
+      }
+    },
+    "arch:transformer|mods:all": {
+      "datatest": {
+        "f1_mean": 0.9515877147319105,
+        "f1_std": 0.0,
+        "auc_mean": 0.988166507481891,
+        "auc_std": 0.0,
+        "acc_mean": 0.9648526077097506,
+        "acc_std": 0.0
+      },
+      "datatest2": {
+        "f1_mean": 0.8878755364806867,
+        "f1_std": 0.0,
+        "auc_mean": 0.9935106851722411,
+        "auc_std": 0.0,
+        "acc_mean": 0.9570533237439638,
+        "acc_std": 0.0
+      }
+    },
+    "arch:hybrid|mods:all": {
+      "datatest": {
+        "f1_mean": 0.9654461062403301,
+        "f1_std": 0.0,
+        "auc_mean": 0.9870366158039803,
+        "auc_std": 0.0,
+        "acc_mean": 0.9746787603930461,
+        "acc_std": 0.0
+      },
+      "datatest2": {
+        "f1_mean": 0.9156626506024096,
+        "f1_std": 0.0,
+        "auc_mean": 0.9894600274091919,
+        "auc_std": 0.0,
+        "acc_mean": 0.9669166752286037,
+        "acc_std": 0.0
+      }
+    },
+    "arch:hybrid|mods:Temperature": {
+      "datatest": {
+        "f1_mean": 0.5328467153284672,
+        "f1_std": 0.0,
+        "auc_mean": 0.7004212766722303,
+        "auc_std": 0.0,
+        "acc_mean": 0.6130007558578987,
+        "acc_std": 0.0
+      },
+      "datatest2": {
+        "f1_mean": 0.5891276864728192,
+        "f1_std": 0.0,
+        "auc_mean": 0.8728892012516395,
+        "auc_std": 0.0,
+        "acc_mean": 0.766259118462961,
+        "acc_std": 0.0
+      }
+    },
+    "arch:hybrid|mods:Humidity": {
+      "datatest": {
+        "f1_mean": 0.007697241821680564,
+        "f1_std": 0.0,
+        "auc_mean": 0.28354516994550116,
+        "auc_std": 0.0,
+        "acc_mean": 0.41534391534391535,
+        "acc_std": 0.0
+      },
+      "datatest2": {
+        "f1_mean": 0.14301576726626694,
+        "f1_std": 0.0,
+        "auc_mean": 0.4468002038742503,
+        "auc_std": 0.0,
+        "acc_mean": 0.603513818966403,
+        "acc_std": 0.0
+      }
+    },
+    "arch:hybrid|mods:Light": {
+      "datatest": {
+        "f1_mean": 0.9719530851606323,
+        "f1_std": 0.0,
+        "auc_mean": 0.9860427697779077,
+        "auc_std": 0.0,
+        "acc_mean": 0.9792139077853363,
+        "acc_std": 0.0
+      },
+      "datatest2": {
+        "f1_mean": 0.9868613138686131,
+        "f1_std": 0.0,
+        "auc_mean": 0.9987194868098861,
+        "auc_std": 0.0,
+        "acc_mean": 0.9944518647898901,
+        "acc_std": 0.0
+      }
+    },
+    "arch:hybrid|mods:CO2": {
+      "datatest": {
+        "f1_mean": 0.8972407231208372,
+        "f1_std": 0.0,
+        "auc_mean": 0.9697705941817086,
+        "auc_std": 0.0,
+        "acc_mean": 0.9183673469387755,
+        "acc_std": 0.0
+      },
+      "datatest2": {
+        "f1_mean": 0.45179726274627763,
+        "f1_std": 0.0,
+        "auc_mean": 0.7712940834899588,
+        "auc_std": 0.0,
+        "acc_mean": 0.6255008733175794,
+        "acc_std": 0.0
+      }
+    },
+    "arch:hybrid|mods:HumidityRatio": {
+      "datatest": {
+        "f1_mean": 0.5593360995850623,
+        "f1_std": 0.0,
+        "auc_mean": 0.6721454740183794,
+        "auc_std": 0.0,
+        "acc_mean": 0.5986394557823129,
+        "acc_std": 0.0
+      },
+      "datatest2": {
+        "f1_mean": 0.37381703470031546,
+        "f1_std": 0.0,
+        "auc_mean": 0.6037621130274239,
+        "auc_std": 0.0,
+        "acc_mean": 0.4289530463372033,
+        "acc_std": 0.0
+      }
+    }
+  },
+  "S1": {
+    "arch:cnn|mods:all": {
+      "sharjah_test": {
+        "f1_mean": 0.29457364341085274,
+        "f1_std": 0.0,
+        "auc_mean": 0.4913639070875522,
+        "auc_std": 0.0,
+        "acc_mean": 0.4484848484848485,
+        "acc_std": 0.0
+      }
+    },
+    "arch:transformer|mods:all": {
+      "sharjah_test": {
+        "f1_mean": 0.13333333333333333,
+        "f1_std": 0.0,
+        "auc_mean": 0.45607504466944615,
+        "auc_std": 0.0,
+        "acc_mean": 0.4484848484848485,
+        "acc_std": 0.0
+      }
+    },
+    "arch:hybrid|mods:all": {
+      "sharjah_test": {
+        "f1_mean": 0.1774193548387097,
+        "f1_std": 0.0,
+        "auc_mean": 0.41438356164383555,
+        "auc_std": 0.0,
+        "acc_mean": 0.38181818181818183,
+        "acc_std": 0.0
+      }
+    },
+    "arch:hybrid|mods:temp": {
+      "sharjah_test": {
+        "f1_mean": 0.07207207207207207,
+        "f1_std": 0.0,
+        "auc_mean": 0.3840083382966051,
+        "auc_std": 0.0,
+        "acc_mean": 0.37575757575757573,
+        "acc_std": 0.0
+      }
+    },
+    "arch:hybrid|mods:hum": {
+      "sharjah_test": {
+        "f1_mean": 0.6010362694300518,
+        "f1_std": 0.0,
+        "auc_mean": 0.5172721858248958,
+        "auc_std": 0.0,
+        "acc_mean": 0.5333333333333333,
+        "acc_std": 0.0
+      }
+    },
+    "arch:hybrid|mods:energy": {
+      "sharjah_test": {
+        "f1_mean": 0.0,
+        "f1_std": 0.0,
+        "auc_mean": 0.5,
+        "auc_std": 0.0,
+        "acc_mean": 0.44242424242424244,
+        "acc_std": 0.0
+      }
+    },
+    "arch:hybrid|mods:temp+hum": {
+      "sharjah_test": {
+        "f1_mean": 0.36879432624113473,
+        "f1_std": 0.0,
+        "auc_mean": 0.5192078618225134,
+        "auc_std": 0.0,
+        "acc_mean": 0.46060606060606063,
+        "acc_std": 0.0
+      }
+    }
+  },
+  "S2": {
+    "arch:cnn|mods:all": {
+      "sharjah_test": {
+        "rmse_mean": 2.3641362142658577,
+        "rmse_std": 0.0,
+        "mae_mean": 1.867008071899417,
+        "mae_std": 0.0
+      }
+    },
+    "arch:transformer|mods:all": {
+      "sharjah_test": {
+        "rmse_mean": 2.037458858005944,
+        "rmse_std": 0.0,
+        "mae_mean": 1.7965997106378762,
+        "mae_std": 0.0
+      }
+    },
+    "arch:hybrid|mods:all": {
+      "sharjah_test": {
+        "rmse_mean": 0.7344554432520338,
+        "rmse_std": 0.0,
+        "mae_mean": 0.5954282587224764,
+        "mae_std": 0.0
+      }
+    },
+    "arch:hybrid|mods:temp": {
+      "sharjah_test": {
+        "rmse_mean": 1.4604759242831256,
+        "rmse_std": 0.0,
+        "mae_mean": 1.2646774319735479,
+        "mae_std": 0.0
+      }
+    },
+    "arch:hybrid|mods:hum": {
+      "sharjah_test": {
+        "rmse_mean": 3.976634982908492,
+        "rmse_std": 0.0,
+        "mae_mean": 3.8608544644442437,
+        "mae_std": 0.0
+      }
+    },
+    "arch:hybrid|mods:time": {
+      "sharjah_test": {
+        "rmse_mean": 7.409479958685988,
+        "rmse_std": 0.0,
+        "mae_mean": 7.401869603937319,
+        "mae_std": 0.0
+      }
+    },
+    "arch:hybrid|mods:temp+hum": {
+      "sharjah_test": {
+        "rmse_mean": 1.305219115785799,
+        "rmse_std": 0.0,
+        "mae_mean": 1.0371402185613463,
+        "mae_std": 0.0
+      }
+    }
+  },
+  "X1": {
+    "train:cand|test:cand(test2)": {
+      "t": {
+        "f1_mean": 0.4160791329053983,
+        "f1_std": 0.0,
+        "auc_mean": 0.6262722506518288,
+        "auc_std": 0.0,
+        "acc_mean": 0.4306966246024418,
+        "acc_std": 0.0
+      }
+    },
+    "train:shar|test:shar": {
+      "t": {
+        "f1_mean": 0.36879432624113473,
+        "f1_std": 0.0,
+        "auc_mean": 0.5192078618225134,
+        "auc_std": 0.0,
+        "acc_mean": 0.46060606060606063,
+        "acc_std": 0.0
+      }
+    },
+    "train:cand|test:shar": {
+      "t": {
+        "f1_mean": 0.41420118343195267,
+        "f1_std": 0.0,
+        "auc_mean": 0.37224538415723646,
+        "auc_std": 0.0,
+        "acc_mean": 0.4,
+        "acc_std": 0.0
+      }
+    },
+    "train:shar|test:cand(test2)": {
+      "t": {
+        "f1_mean": 0.5281150159744409,
+        "f1_std": 0.0,
+        "auc_mean": 0.7729481143519705,
+        "auc_std": 0.0,
+        "acc_mean": 0.696932389453165,
+        "acc_std": 0.0
+      }
+    }
+  }
+}

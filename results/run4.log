@@ -1,0 +1,4 @@
+  cnn: dt2 F1=0.752
+  transformer: dt2 F1=0.812
+  hybrid: dt2 F1=0.853
+DONE -> hybrid

@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# excluded from this repo (paper source, checkpoints, datasets)
+paper/
+ckpt/
+data/
+*.zip
+
+# LaTeX build artifacts
+*.aux
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
+*.out
+
+.DS_Store

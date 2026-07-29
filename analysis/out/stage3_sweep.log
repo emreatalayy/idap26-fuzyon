@@ -1,0 +1,37 @@
+  [candanedo] lf_avg_drop seed 0
+  [candanedo] lf_avg_drop seed 1
+  [candanedo] lf_avg_drop seed 2
+  [candanedo] lf_avg_drop seed 3
+  [candanedo] lf_avg_drop seed 4
+  [candanedo] lf_avg_drop seed 5
+  [candanedo] lf_avg_drop seed 6
+  [candanedo] lf_avg_drop seed 7
+  [candanedo] lf_avg_drop seed 8
+  [candanedo] lf_avg_drop seed 9
+  [candanedo] lf_avg_drop seed 10
+  [candanedo] lf_avg_drop seed 11
+  [uci864] lf_avg_drop seed 0
+  [uci864] lf_avg_drop seed 1
+  [uci864] lf_avg_drop seed 2
+  [uci864] lf_avg_drop seed 3
+  [uci864] lf_avg_drop seed 4
+  [uci864] lf_avg_drop seed 5
+  [uci864] lf_avg_drop seed 6
+  [uci864] lf_avg_drop seed 7
+  [uci864] lf_avg_drop seed 8
+  [uci864] lf_avg_drop seed 9
+  [uci864] lf_avg_drop seed 10
+  [uci864] lf_avg_drop seed 11
+wrote 864 rows -> C:\Users\atala\Desktop\idap\stage3_out/stage1_raw.json
+
+=== candanedo (420 cells) ===
+  Spearman(delta_u, damage)      rho=+0.115  p=0.0180
+  Spearman(detector, damage)     rho=-0.115   <- expect ~0
+  detection rate at delta_u>0.25 0.129
+  max |delta_u| on INTACT heads  0.00e+00   <- must be ~0
+
+=== uci864 (420 cells) ===
+  Spearman(delta_u, damage)      rho=+0.209  p=0.0000
+  Spearman(detector, damage)     rho=+0.405   <- expect ~0
+  detection rate at delta_u>0.25 0.388
+  max |delta_u| on INTACT heads  0.00e+00   <- must be ~0

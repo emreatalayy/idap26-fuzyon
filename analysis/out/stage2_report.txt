@@ -1,0 +1,111 @@
+## Stage 2 -- temiz basarim ve kalibrasyon
+[candanedo] [ugf_nodrop    ] threshold=0.311+-0.206 f1@0.5=0.940+-0.025 f1_cal=0.964+-0.026 auc=0.998+-0.000
+[candanedo] [lf_avg        ] threshold=0.647+-0.019 f1@0.5=0.651+-0.036 f1_cal=0.841+-0.021 auc=0.979+-0.003
+[candanedo] [ugf           ] threshold=0.440+-0.082 f1@0.5=0.902+-0.028 f1_cal=0.892+-0.030 auc=0.974+-0.021
+[candanedo] [lf_avg_drop   ] threshold=0.642+-0.032 f1@0.5=0.635+-0.032 f1_cal=0.852+-0.017 auc=0.979+-0.004
+[candanedo] [ugf_aug       ] threshold=0.276+-0.203 f1@0.5=0.971+-0.017 f1_cal=0.961+-0.020 auc=0.998+-0.000
+[candanedo] [lf_avg_aug    ] threshold=0.667+-0.013 f1@0.5=0.645+-0.029 f1_cal=0.859+-0.018 auc=0.980+-0.002
+[candanedo] [ugf_augm      ] threshold=0.275+-0.108 f1@0.5=0.955+-0.028 f1_cal=0.944+-0.015 auc=0.996+-0.002
+[candanedo] [lf_avg_augm   ] threshold=0.635+-0.010 f1@0.5=0.673+-0.018 f1_cal=0.873+-0.022 auc=0.983+-0.002
+[candanedo] [plain_fusion  ] threshold=0.293+-0.296 f1@0.5=0.853+-0.073 f1_cal=0.829+-0.075 auc=0.975+-0.019
+[candanedo] [plain_dropout ] threshold=0.748+-0.288 f1@0.5=0.774+-0.050 f1_cal=0.821+-0.071 auc=0.979+-0.008
+[candanedo] [random_forest ] threshold=0.307+-0.184 f1@0.5=0.942+-0.011 f1_cal=0.917+-0.024 auc=0.998+-0.000
+[uci864] [ugf_nodrop    ] threshold=0.472+-0.097 f1@0.5=0.907+-0.117 f1_cal=0.864+-0.161 auc=0.997+-0.002
+[uci864] [lf_avg        ] threshold=0.595+-0.029 f1@0.5=0.967+-0.004 f1_cal=0.884+-0.148 auc=0.994+-0.002
+[uci864] [ugf           ] threshold=0.501+-0.064 f1@0.5=0.943+-0.033 f1_cal=0.902+-0.124 auc=0.997+-0.002
+[uci864] [lf_avg_drop   ] threshold=0.609+-0.035 f1@0.5=0.964+-0.011 f1_cal=0.879+-0.154 auc=0.995+-0.001
+[uci864] [ugf_aug       ] threshold=0.445+-0.105 f1@0.5=0.823+-0.165 f1_cal=0.804+-0.190 auc=0.995+-0.001
+[uci864] [lf_avg_aug    ] threshold=0.606+-0.039 f1@0.5=0.962+-0.013 f1_cal=0.854+-0.147 auc=0.994+-0.001
+[uci864] [ugf_augm      ] threshold=0.498+-0.050 f1@0.5=0.705+-0.118 f1_cal=0.681+-0.142 auc=0.993+-0.001
+[uci864] [lf_avg_augm   ] threshold=0.628+-0.048 f1@0.5=0.965+-0.005 f1_cal=0.733+-0.197 auc=0.994+-0.001
+[uci864] [plain_fusion  ] threshold=0.892+-0.129 f1@0.5=0.755+-0.092 f1_cal=0.684+-0.099 auc=0.996+-0.003
+[uci864] [plain_dropout ] threshold=0.918+-0.128 f1@0.5=0.985+-0.011 f1_cal=0.947+-0.064 auc=0.998+-0.002
+[uci864] [random_forest ] threshold=0.443+-0.234 f1@0.5=0.567+-0.001 f1_cal=0.562+-0.017 auc=0.999+-0.000
+
+## Stage 2 -- Tablo VI (kalibre esik, dominant modalite bozuk)
+[candanedo] [ugf_nodrop    ] clean=0.964+-0.026 dead=0.012+-0.033 noise=0.196+-0.244 stuck=0.903+-0.019 drift=0.333+-0.200 offset1=0.849+-0.085 offset2=0.270+-0.128 offset3=0.264+-0.135
+[candanedo] [lf_avg        ] clean=0.841+-0.021 dead=0.619+-0.088 noise=0.792+-0.033 stuck=0.823+-0.020 drift=0.611+-0.044 offset1=0.720+-0.035 offset2=0.600+-0.045 offset3=0.593+-0.045
+[candanedo] [ugf           ] clean=0.892+-0.030 dead=0.552+-0.038 noise=0.290+-0.175 stuck=0.840+-0.023 drift=0.337+-0.106 offset1=0.580+-0.077 offset2=0.245+-0.097 offset3=0.243+-0.102
+[candanedo] [lf_avg_drop   ] clean=0.852+-0.017 dead=0.617+-0.107 noise=0.796+-0.069 stuck=0.829+-0.020 drift=0.590+-0.036 offset1=0.714+-0.052 offset2=0.585+-0.038 offset3=0.576+-0.035
+[candanedo] [ugf_aug       ] clean=0.961+-0.020 dead=0.322+-0.093 noise=0.707+-0.109 stuck=0.884+-0.024 drift=0.695+-0.243 offset1=0.864+-0.066 offset2=0.346+-0.002 offset3=0.347+-0.005
+[candanedo] [lf_avg_aug    ] clean=0.859+-0.018 dead=0.497+-0.132 noise=0.815+-0.020 stuck=0.840+-0.018 drift=0.646+-0.020 offset1=0.755+-0.023 offset2=0.629+-0.020 offset3=0.623+-0.021
+[candanedo] [ugf_augm      ] clean=0.944+-0.015 dead=0.366+-0.049 noise=0.836+-0.031 stuck=0.868+-0.016 drift=0.847+-0.084 offset1=0.770+-0.089 offset2=0.324+-0.049 offset3=0.350+-0.011
+[candanedo] [lf_avg_augm   ] clean=0.873+-0.022 dead=0.574+-0.098 noise=0.833+-0.017 stuck=0.852+-0.020 drift=0.648+-0.030 offset1=0.764+-0.027 offset2=0.605+-0.028 offset3=0.591+-0.030
+[candanedo] [plain_fusion  ] clean=0.829+-0.075 dead=0.143+-0.143 noise=0.665+-0.184 stuck=0.799+-0.071 drift=0.434+-0.093 offset1=0.597+-0.096 offset2=0.383+-0.054 offset3=0.350+-0.019
+[candanedo] [plain_dropout ] clean=0.821+-0.071 dead=0.431+-0.083 noise=0.282+-0.234 stuck=0.784+-0.064 drift=0.321+-0.197 offset1=0.463+-0.166 offset2=0.291+-0.130 offset3=0.275+-0.124
+[candanedo] [random_forest ] clean=0.917+-0.024 dead=0.334+-0.154 noise=0.429+-0.122 stuck=0.869+-0.023 drift=0.337+-0.019 offset1=0.590+-0.120 offset2=0.337+-0.019 offset3=0.336+-0.019
+  (bozulan: Light)
+[uci864] [ugf_nodrop    ] clean=0.864+-0.161 dead=0.785+-0.200 noise=0.854+-0.153 stuck=0.781+-0.159 drift=0.851+-0.155 offset1=0.855+-0.160 offset2=0.847+-0.160 offset3=0.838+-0.162
+[uci864] [lf_avg        ] clean=0.884+-0.148 dead=0.804+-0.200 noise=0.862+-0.139 stuck=0.804+-0.145 drift=0.882+-0.147 offset1=0.883+-0.148 offset2=0.882+-0.147 offset3=0.881+-0.148
+[uci864] [ugf           ] clean=0.902+-0.124 dead=0.804+-0.163 noise=0.887+-0.119 stuck=0.803+-0.105 drift=0.902+-0.106 offset1=0.903+-0.105 offset2=0.896+-0.111 offset3=0.882+-0.124
+[uci864] [lf_avg_drop   ] clean=0.879+-0.154 dead=0.535+-0.081 noise=0.867+-0.153 stuck=0.790+-0.150 drift=0.873+-0.154 offset1=0.874+-0.154 offset2=0.872+-0.153 offset3=0.864+-0.152
+[uci864] [ugf_aug       ] clean=0.804+-0.190 dead=0.708+-0.189 noise=0.805+-0.176 stuck=0.732+-0.169 drift=0.803+-0.188 offset1=0.801+-0.190 offset2=0.796+-0.192 offset3=0.791+-0.190
+[uci864] [lf_avg_aug    ] clean=0.854+-0.147 dead=0.494+-0.105 noise=0.826+-0.136 stuck=0.755+-0.146 drift=0.856+-0.148 offset1=0.850+-0.146 offset2=0.856+-0.147 offset3=0.854+-0.147
+[uci864] [ugf_augm      ] clean=0.681+-0.142 dead=0.584+-0.117 noise=0.684+-0.134 stuck=0.618+-0.123 drift=0.689+-0.144 offset1=0.680+-0.142 offset2=0.685+-0.143 offset3=0.690+-0.145
+[uci864] [lf_avg_augm   ] clean=0.733+-0.197 dead=0.430+-0.204 noise=0.718+-0.180 stuck=0.647+-0.182 drift=0.736+-0.200 offset1=0.733+-0.196 offset2=0.736+-0.199 offset3=0.736+-0.199
+[uci864] [plain_fusion  ] clean=0.684+-0.099 dead=0.522+-0.038 noise=0.643+-0.143 stuck=0.725+-0.083 drift=0.501+-0.268 offset1=0.590+-0.293 offset2=0.392+-0.272 offset3=0.325+-0.212
+[uci864] [plain_dropout ] clean=0.947+-0.064 dead=0.850+-0.086 noise=0.913+-0.063 stuck=0.892+-0.074 drift=0.700+-0.283 offset1=0.923+-0.078 offset2=0.430+-0.232 offset3=0.247+-0.057
+[uci864] [random_forest ] clean=0.562+-0.017 dead=0.565+-0.008 noise=0.563+-0.015 stuck=0.561+-0.017 drift=0.561+-0.020 offset1=0.562+-0.017 offset2=0.558+-0.029 offset3=0.558+-0.029
+  (bozulan: PIR)
+
+## Stage 2 -- per-modalite sinyal, hasar takibi ve tespit
+ds         model         rho(dS,hasar)       p   AUROC   >0.25    dS<0  dS(dead)  dS(off3)
+candanedo  ugf_nodrop           +0.188  0.2803   0.343    0/35   25/35   -0.0237   -0.0586
+candanedo  lf_avg               +0.113  0.5185   0.525    3/35   19/35   +0.1793   -0.0823
+candanedo  ugf                  -0.191  0.2724   0.495    4/35   19/35   +0.3222   -0.1215
+candanedo  lf_avg_drop          +0.463  0.0051   0.517    5/35   21/35   +0.2638   -0.0971
+candanedo  ugf_aug              +0.213  0.2201   0.388    1/35   23/35   +0.1667   -0.0434
+candanedo  lf_avg_aug           +0.226  0.1911   0.535    3/35   19/35   +0.1992   -0.0797
+candanedo  ugf_augm             +0.167  0.3386   0.471    1/35   15/35   +0.1769   -0.0606
+candanedo  lf_avg_augm          +0.066  0.7060   0.559    2/35   17/35   +0.2208   -0.0419
+
+uci864     ugf_nodrop           -0.272  0.1140   0.767    6/35    3/35   +0.1493   +0.1891
+uci864     lf_avg               +0.242  0.1616   0.704   11/35   11/35   +0.2166   +0.0447
+uci864     ugf                  -0.089  0.6109   0.858   13/35    1/35   +0.7349   +0.1744
+uci864     lf_avg_drop          +0.248  0.1511   0.789   15/35    8/35   +0.8655   +0.0653
+uci864     ugf_aug              +0.145  0.4056   0.863   22/35    1/35   +0.4715   +0.3910
+uci864     lf_avg_aug           +0.207  0.2322   0.876   23/35    3/35   +0.8363   +0.3226
+uci864     ugf_augm             +0.157  0.3672   0.875   23/35    1/35   +0.6110   +0.4437
+uci864     lf_avg_augm          +0.028  0.8744   0.870   22/35    1/35   +0.8486   +0.3635
+
+dS = Delta sinyal: u_m (ugf, ugf_nodrop) veya predictive entropy/bit (lf_avg).
+dS(dead)/dS(off3) = 5 modalite ortalamasi, o fault icin.
+
+## Augmentasyon x mimari: fault basina dS
+   kol -> (UGF, LF-avg): none=(ugf_nodrop,lf_avg) | dropout=(ugf,lf_avg_drop) | aug=(ugf_aug,lf_avg_aug) | augm=(ugf_augm,lf_avg_augm)
+[candanedo]
+   fault       ugf_nodrop       lf_avg          ugf  lf_avg_drop      ugf_aug   lf_avg_aug     ugf_augm  lf_avg_augm
+   dead           -0.0237      +0.1793      +0.3222      +0.2638      +0.1667      +0.1992      +0.1769      +0.2208
+   noise          -0.2223      +0.1299      -0.1108      +0.1086      +0.0170      +0.1387      -0.0319      +0.0882
+   stuck          +0.0014      -0.0006      +0.0023      -0.0004      -0.0010      -0.0007      +0.0006      -0.0006
+   drift          -0.0388      -0.0805      -0.1125      -0.0982      +0.0339      -0.0652      +0.0204      +0.0079
+   offset1        -0.0012      +0.0012      +0.0402      -0.0093      +0.0075      +0.0069      -0.0200      +0.0344
+   offset2        -0.0306      -0.0927      -0.1211      -0.0976      -0.0345      -0.0882      -0.0621      -0.0443
+   offset3        -0.0586      -0.0823      -0.1215      -0.0971      -0.0434      -0.0797      -0.0606      -0.0419
+[uci864]
+   fault       ugf_nodrop       lf_avg          ugf  lf_avg_drop      ugf_aug   lf_avg_aug     ugf_augm  lf_avg_augm
+   dead           +0.1493      +0.2166      +0.7349      +0.8655      +0.4715      +0.8363      +0.6110      +0.8486
+   noise          +0.1543      +0.4472      +0.0916      +0.3553      +0.1223      +0.3424      +0.0840      +0.2405
+   stuck          +0.0010      +0.0046      +0.0060      +0.0099      +0.0043      +0.0109      +0.0067      +0.0122
+   drift          +0.1524      +0.0700      +0.2077      +0.1317      +0.4595      +0.5532      +0.5447      +0.4419
+   offset1        +0.1379      +0.0612      +0.3334      +0.2870      +0.4040      +0.4896      +0.5188      +0.4060
+   offset2        +0.1631      +0.0668      +0.1848      +0.1202      +0.4499      +0.5538      +0.5470      +0.4475
+   offset3        +0.1891      +0.0447      +0.1744      +0.0653      +0.3910      +0.3226      +0.4437      +0.3635
+
+## Intact-head kontrolu (Stage 2 modelleri)
+   candanedo  ugf_nodrop   max |dS| intact = 0.00e+00
+   candanedo  lf_avg       max |dS| intact = 0.00e+00
+   candanedo  ugf          max |dS| intact = 0.00e+00
+   candanedo  lf_avg_drop  max |dS| intact = 0.00e+00
+   candanedo  ugf_aug      max |dS| intact = 0.00e+00
+   candanedo  lf_avg_aug   max |dS| intact = 0.00e+00
+   candanedo  ugf_augm     max |dS| intact = 0.00e+00
+   candanedo  lf_avg_augm  max |dS| intact = 0.00e+00
+   uci864     ugf_nodrop   max |dS| intact = 0.00e+00
+   uci864     lf_avg       max |dS| intact = 0.00e+00
+   uci864     ugf          max |dS| intact = 0.00e+00
+   uci864     lf_avg_drop  max |dS| intact = 0.00e+00
+   uci864     ugf_aug      max |dS| intact = 0.00e+00
+   uci864     lf_avg_aug   max |dS| intact = 0.00e+00
+   uci864     ugf_augm     max |dS| intact = 0.00e+00
+   uci864     lf_avg_augm  max |dS| intact = 0.00e+00

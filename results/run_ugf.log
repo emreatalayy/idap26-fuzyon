@@ -1,0 +1,43 @@
+training models...
+  seed 0 done (222s)
+  seed 1 done (449s)
+  seed 2 done (613s)
+  seed 3 done (811s)
+  seed 4 done (995s)
+  seed 5 done (1228s)
+  seed 6 done (1405s)
+  seed 7 done (1570s)
+  seed 8 done (1745s)
+  seed 9 done (1981s)
+  seed 10 done (2229s)
+  seed 11 done (2479s)
+
+DONE in 2479s
+  clean hybrid   F1=0.853
+  clean gated    F1=0.285
+  clean ugf      F1=0.902
+  clean rf       F1=0.942
+  robustness (Light corrupted), F1:
+    hybrid      dropout=0.046 noise=0.684 stuck=0.821 drift=0.474
+    gated       dropout=0.228 noise=0.299 stuck=0.276 drift=0.199
+    ugf         dropout=0.564 noise=0.198 stuck=0.848 drift=0.354
+    rf          dropout=0.002 noise=0.566 stuck=0.879 drift=0.333
+    light_only  dropout=0.000 noise=0.106 stuck=0.915 drift=0.525
+  UGF mean uncertainty per modality (clean): [0.623, 0.806, 0.132, 0.432, 0.692]
+  UGF uncertainty (Light dropout): [0.623, 0.806, 0.845, 0.432, 0.692]
+  faithfulness: {
+  "permutation": {
+    "spearman": 0.49999999999999994,
+    "spearman_p": 0.39100221895577053,
+    "kendall": 0.39999999999999997,
+    "kendall_p": 0.48333333333333334,
+    "top1_hit": true
+  },
+  "ugf_inverse_uncertainty": {
+    "spearman": 0.8999999999999998,
+    "spearman_p": 0.03738607346849874,
+    "kendall": 0.7999999999999999,
+    "kendall_p": 0.08333333333333333,
+    "top1_hit": true
+  }
+}

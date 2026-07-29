@@ -1,0 +1,9 @@
+  cnn: F1=0.752+-0.087 (12 seeds)
+  transformer: F1=0.812+-0.072 (12 seeds)
+  hybrid: F1=0.853+-0.073 (12 seeds)
+  gated: F1=0.285+-0.084 (12 seeds)
+  randomforest: F1=0.942+-0.011
+  gated_fixed_light: F1=0.962+-0.019 AUC=0.998
+
+DONE in 1580s. Wilcoxon floor (n=12) = 0.00049
+gated_vs_hybrid Holm p = 3.6872242545643377e-09

@@ -1,0 +1,150 @@
+## Esik kalibrasyonu
+[candanedo] [ugf] threshold=0.440+-0.082 f1@0.5=0.902+-0.028 f1_calibrated=0.892+-0.030 auc=0.974+-0.021
+[candanedo] [plain_fusion] threshold=0.293+-0.296 f1@0.5=0.853+-0.073 f1_calibrated=0.829+-0.075 auc=0.975+-0.019
+[candanedo] [plain_dropout] threshold=0.748+-0.288 f1@0.5=0.774+-0.050 f1_calibrated=0.821+-0.071 auc=0.979+-0.008
+[candanedo] [random_forest] threshold=0.307+-0.184 f1@0.5=0.942+-0.011 f1_calibrated=0.917+-0.024 auc=0.998+-0.000
+[uci864] [ugf] threshold=0.501+-0.064 f1@0.5=0.943+-0.033 f1_calibrated=0.902+-0.124 auc=0.997+-0.002
+[uci864] [plain_fusion] threshold=0.892+-0.129 f1@0.5=0.755+-0.092 f1_calibrated=0.684+-0.099 auc=0.996+-0.003
+[uci864] [plain_dropout] threshold=0.918+-0.128 f1@0.5=0.985+-0.011 f1_calibrated=0.947+-0.064 auc=0.998+-0.002
+[uci864] [random_forest] threshold=0.443+-0.234 f1@0.5=0.567+-0.001 f1_calibrated=0.562+-0.017 auc=0.999+-0.000
+
+## Tablo VI -- fault robustness (kalibre esik, F1 mean+-std, 12 seed)
+[candanedo] [ugf] clean=0.892+-0.030 dead=0.552+-0.038 noise=0.290+-0.175 stuck=0.840+-0.023 drift=0.337+-0.106 offset1=0.580+-0.077 offset2=0.245+-0.097 offset3=0.243+-0.102
+[candanedo] [plain_fusion] clean=0.829+-0.075 dead=0.143+-0.143 noise=0.665+-0.184 stuck=0.799+-0.071 drift=0.434+-0.093 offset1=0.597+-0.096 offset2=0.383+-0.054 offset3=0.350+-0.019
+[candanedo] [plain_dropout] clean=0.821+-0.071 dead=0.431+-0.083 noise=0.282+-0.234 stuck=0.784+-0.064 drift=0.321+-0.197 offset1=0.463+-0.166 offset2=0.291+-0.130 offset3=0.275+-0.124
+[candanedo] [random_forest] clean=0.917+-0.024 dead=0.334+-0.154 noise=0.429+-0.122 stuck=0.869+-0.023 drift=0.337+-0.019 offset1=0.590+-0.120 offset2=0.337+-0.019 offset3=0.336+-0.019
+[uci864] [ugf] clean=0.902+-0.124 dead=0.804+-0.163 noise=0.887+-0.119 stuck=0.803+-0.105 drift=0.902+-0.106 offset1=0.903+-0.105 offset2=0.896+-0.111 offset3=0.882+-0.124
+[uci864] [plain_fusion] clean=0.684+-0.099 dead=0.522+-0.038 noise=0.643+-0.143 stuck=0.725+-0.083 drift=0.501+-0.268 offset1=0.590+-0.293 offset2=0.392+-0.272 offset3=0.325+-0.212
+[uci864] [plain_dropout] clean=0.947+-0.064 dead=0.850+-0.086 noise=0.913+-0.063 stuck=0.892+-0.074 drift=0.700+-0.283 offset1=0.923+-0.078 offset2=0.430+-0.232 offset3=0.247+-0.057
+[uci864] [random_forest] clean=0.562+-0.017 dead=0.565+-0.008 noise=0.563+-0.015 stuck=0.561+-0.017 drift=0.561+-0.020 offset1=0.562+-0.017 offset2=0.558+-0.029 offset3=0.558+-0.029
+  (faulted modality: candanedo=Light, uci864=PIR)
+
+## Tablo VI-AUC -- ayni hucreler
+[candanedo] [ugf] clean=0.974+-0.021 dead=0.831+-0.042 noise=0.708+-0.142 stuck=0.950+-0.019 drift=0.592+-0.229 offset1=0.835+-0.113 offset2=0.366+-0.214 offset3=0.356+-0.189
+[candanedo] [plain_fusion] clean=0.975+-0.019 dead=0.587+-0.072 noise=0.930+-0.065 stuck=0.953+-0.017 drift=0.896+-0.098 offset1=0.950+-0.049 offset2=0.780+-0.173 offset3=0.522+-0.142
+[candanedo] [plain_dropout] clean=0.979+-0.008 dead=0.707+-0.035 noise=0.901+-0.073 stuck=0.958+-0.006 drift=0.686+-0.212 offset1=0.841+-0.064 offset2=0.414+-0.255 offset3=0.235+-0.191
+[candanedo] [random_forest] clean=0.998+-0.000 dead=0.607+-0.018 noise=0.859+-0.007 stuck=0.968+-0.002 drift=0.658+-0.038 offset1=0.977+-0.003 offset2=0.103+-0.026 offset3=0.190+-0.060
+[uci864] [ugf] clean=0.997+-0.002 dead=0.996+-0.002 noise=0.996+-0.002 stuck=0.995+-0.002 drift=0.996+-0.002 offset1=0.996+-0.002 offset2=0.996+-0.002 offset3=0.996+-0.002
+[uci864] [plain_fusion] clean=0.996+-0.003 dead=0.877+-0.146 noise=0.947+-0.076 stuck=0.987+-0.010 drift=0.810+-0.198 offset1=0.857+-0.204 offset2=0.736+-0.219 offset3=0.679+-0.245
+[uci864] [plain_dropout] clean=0.998+-0.002 dead=0.997+-0.002 noise=0.996+-0.003 stuck=0.993+-0.003 drift=0.980+-0.024 offset1=0.997+-0.003 offset2=0.867+-0.163 offset3=0.691+-0.265
+[uci864] [random_forest] clean=0.999+-0.000 dead=0.998+-0.000 noise=0.989+-0.004 stuck=0.998+-0.000 drift=0.880+-0.074 offset1=0.999+-0.000 offset2=0.875+-0.077 offset3=0.875+-0.077
+  (faulted modality: candanedo=Light, uci864=PIR)
+
+## Tablo VII -- faulted modalitenin u ve Delta-u (5 ondalik)
+[candanedo]  (u_clean per modality, 12-seed mean)
+   Temperature    u_clean=0.62284
+       dead: u=0.91852 du=+0.29569
+       noise: u=0.55485 du=-0.06799
+       stuck: u=0.62165 du=-0.00119
+       drift: u=0.74078 du=+0.11794
+       offset1: u=0.82273 du=+0.19989
+       offset2: u=0.71876 du=+0.09593
+       offset3: u=0.66621 du=+0.04338
+   Humidity       u_clean=0.80639
+       dead: u=0.90805 du=+0.10166
+       noise: u=0.53517 du=-0.27122
+       stuck: u=0.80588 du=-0.00051
+       drift: u=0.57689 du=-0.22950
+       offset1: u=0.65785 du=-0.14854
+       offset2: u=0.57974 du=-0.22665
+       offset3: u=0.58885 du=-0.21754
+   Light          u_clean=0.13235
+       dead: u=0.84543 du=+0.71308
+       noise: u=0.14917 du=+0.01682
+       stuck: u=0.13833 du=+0.00597
+       drift: u=0.22683 du=+0.09448
+       offset1: u=0.59105 du=+0.45870
+       offset2: u=0.15739 du=+0.02503
+       offset3: u=0.17143 du=+0.03908
+   CO2            u_clean=0.43151
+       dead: u=0.75314 du=+0.32164
+       noise: u=0.32193 du=-0.10958
+       stuck: u=0.44053 du=+0.00903
+       drift: u=0.16730 du=-0.26420
+       offset1: u=0.32639 du=-0.10512
+       offset2: u=0.20493 du=-0.22658
+       offset3: u=0.22509 du=-0.20642
+   HumidityRatio  u_clean=0.69164
+       dead: u=0.87056 du=+0.17892
+       noise: u=0.56985 du=-0.12179
+       stuck: u=0.68966 du=-0.00198
+       drift: u=0.41020 du=-0.28144
+       offset1: u=0.48768 du=-0.20395
+       offset2: u=0.41840 du=-0.27324
+       offset3: u=0.42585 du=-0.26579
+   Delta-u>0.25 tespit (hucre ort.): 4/35
+   Delta-u>0.25 tespit (per-seed):   46/420
+   ROC AUROC=0.4947 ; temiz FPR=0.0000
+   max |Delta-u| intact head=0.00e+00
+   Delta-u<0 olan hucre: 19/35
+[uci864]  (u_clean per modality, 12-seed mean)
+   Temperature    u_clean=0.31678
+       dead: u=0.94054 du=+0.62375
+       noise: u=0.38406 du=+0.06727
+       stuck: u=0.32003 du=+0.00325
+       drift: u=0.72894 du=+0.41215
+       offset1: u=0.59586 du=+0.27908
+       offset2: u=0.81162 du=+0.49483
+       offset3: u=0.83293 du=+0.51615
+   Light          u_clean=0.16306
+       dead: u=0.93961 du=+0.77656
+       noise: u=0.18875 du=+0.02569
+       stuck: u=0.16252 du=-0.00054
+       drift: u=0.28708 du=+0.12403
+       offset1: u=0.76674 du=+0.60368
+       offset2: u=0.24896 du=+0.08590
+       offset3: u=0.20352 du=+0.04047
+   Sound          u_clean=0.13966
+       dead: u=0.93137 du=+0.79170
+       noise: u=0.26273 du=+0.12307
+       stuck: u=0.16263 du=+0.02297
+       drift: u=0.32238 du=+0.18271
+       offset1: u=0.43213 du=+0.29247
+       offset2: u=0.27278 du=+0.13312
+       offset3: u=0.27031 du=+0.13065
+   CO2            u_clean=0.27227
+       dead: u=0.96803 du=+0.69576
+       noise: u=0.37073 du=+0.09846
+       stuck: u=0.27360 du=+0.00134
+       drift: u=0.31844 du=+0.04617
+       offset1: u=0.33700 du=+0.06473
+       offset2: u=0.31508 du=+0.04281
+       offset3: u=0.30306 du=+0.03079
+   PIR            u_clean=0.16333
+       dead: u=0.94994 du=+0.78662
+       noise: u=0.30675 du=+0.14342
+       stuck: u=0.16648 du=+0.00315
+       drift: u=0.43692 du=+0.27360
+       offset1: u=0.59040 du=+0.42707
+       offset2: u=0.33043 du=+0.16711
+       offset3: u=0.31752 du=+0.15420
+   Delta-u>0.25 tespit (hucre ort.): 13/35
+   Delta-u>0.25 tespit (per-seed):   139/420
+   ROC AUROC=0.8581 ; temiz FPR=0.0000
+   max |Delta-u| intact head=0.00e+00
+   Delta-u<0 olan hucre: 1/35
+
+## Modalite-basina tarama
+[candanedo]  (420 per-seed hucre / 35 modalite x fault hucresi)
+   Spearman(Delta-u, hasar) per-seed  : rho=-0.090 p=0.0642
+   Spearman(Delta-u, hasar) hucre ort.: rho=-0.191 p=0.2724
+   Spearman(dedektor AUROC, hasar)    : rho=-0.334 p=0.0502
+   dedektor tespit orani (%5 FPR)     : 27/35 ; ortalama AUROC=0.936 ; FPR=0.050 (tasarim)
+[uci864]  (420 per-seed hucre / 35 modalite x fault hucresi)
+   Spearman(Delta-u, hasar) per-seed  : rho=+0.014 p=0.7775
+   Spearman(Delta-u, hasar) hucre ort.: rho=-0.089 p=0.6109
+   Spearman(dedektor AUROC, hasar)    : rho=+0.055 p=0.7521
+   dedektor tespit orani (%5 FPR)     : 26/35 ; ortalama AUROC=0.909 ; FPR=0.050 (tasarim)
+
+## Tablo IX yeniden analiz
+[candanedo]
+   rho(UGF 1/u, ablation GT) per-seed : +0.867+-0.075  (tie duzeltmeli, n=5)
+   rho(perm.imp plain+dropout, GT)    : +0.492+-0.325
+[uci864]
+   rho(UGF 1/u, ablation GT) per-seed : +0.467+-0.281  (tie duzeltmeli, n=5)
+   rho(perm.imp plain+dropout, GT)    : +0.867+-0.143
+   havuzlanmis n=10 permutasyon testi:
+      UGF 1/u          rho=+0.709 p=0.0268
+      perm.imp p+drop  rho=+0.867 p=0.0022
+
+wrote stage1_report.json / stage1_report.txt

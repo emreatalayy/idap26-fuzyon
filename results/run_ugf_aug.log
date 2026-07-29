@@ -1,0 +1,20 @@
+  seed 0 done (121s)
+  seed 1 done (218s)
+  seed 2 done (295s)
+  seed 3 done (403s)
+  seed 4 done (542s)
+  seed 5 done (627s)
+  seed 6 done (726s)
+  seed 7 done (849s)
+  seed 8 done (932s)
+  seed 9 done (1034s)
+  seed 10 done (1156s)
+  seed 11 done (1251s)
+
+DONE in 1252s
+  ugf      clean F1=0.902 | dropout=0.564 noise=0.198 stuck=0.848 drift=0.354
+  ugf_aug  clean F1=0.971 | dropout=0.280 noise=0.810 stuck=0.907 drift=0.884
+  ugf      u(clean)   [0.623, 0.806, 0.132, 0.432, 0.692]
+  ugf      u(noise)   [0.623, 0.806, 0.149, 0.432, 0.692]
+  ugf_aug  u(clean)   [0.991, 0.979, 0.057, 0.895, 0.99]
+  ugf_aug  u(noise)   [0.991, 0.979, 0.215, 0.895, 0.99]
